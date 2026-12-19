@@ -78,6 +78,10 @@ querying-sql-python-chinook/
 - Analysing data using Pandas.
 - Creating business visualizations using Matplotlib.
 
+## Roadmap.sh Project
+
+Project Link: https://roadmap.sh/projects/querying-sql-python
+
 ## Author
 
 **Somya Nandawat**
